@@ -10,3 +10,5 @@ groq
 # Local vector database for knowledge retrieval
 chromadb
 litellm
+crewai[google-genai]
+crewai-tools
