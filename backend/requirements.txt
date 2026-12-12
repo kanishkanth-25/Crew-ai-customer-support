@@ -1,0 +1,12 @@
+# Core API
+fastapi
+uvicorn[standard]
+python-dotenv
+
+# Multi-agent workflow and Groq LLM provider
+crewai
+groq
+
+# Local vector database for knowledge retrieval
+chromadb
+litellm

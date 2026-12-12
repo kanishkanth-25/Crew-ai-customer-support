@@ -1,0 +1,10 @@
+# Secrets and local environment
+backend/.env
+
+# Python virtual environment and cache
+backend/venv/
+__pycache__/
+*.py[cod]
+
+# Local Chroma vector database
+backend/data/chroma_db/
