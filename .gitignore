@@ -3,8 +3,14 @@ backend/.env
 
 # Python virtual environment and cache
 backend/venv/
+backend/models/
 __pycache__/
 *.py[cod]
 
 # Local Chroma vector database
 backend/data/chroma_db/
+backend/chroma_db/
+backend/data/*.sqlite3
+
+# Local historical ticket exports may contain customer data
+backend/data/history/

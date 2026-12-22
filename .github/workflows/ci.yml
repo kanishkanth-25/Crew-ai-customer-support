@@ -26,3 +26,7 @@ jobs:
       - name: Check core imports
         working-directory: backend
         run: python test_setup.py
+
+      - name: Test sentiment evaluation logic
+        working-directory: backend
+        run: python -m unittest discover -s tests

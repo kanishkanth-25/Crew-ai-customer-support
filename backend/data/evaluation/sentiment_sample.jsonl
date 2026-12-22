@@ -1,0 +1,27 @@
+{"text":"I am furious that I was charged twice for the same order.","label":"negative"}
+{"text":"The app keeps crashing and I have lost hours of work.","label":"negative"}
+{"text":"I still cannot access my account after three attempts. This is frustrating.","label":"negative"}
+{"text":"My delivery arrived broken and I am very disappointed.","label":"negative"}
+{"text":"I was promised a refund last week and nothing has happened.","label":"negative"}
+{"text":"The support instructions did not work at all.","label":"negative"}
+{"text":"I am upset that my subscription was cancelled without warning.","label":"negative"}
+{"text":"This is the third time the payment failed. I am tired of trying.","label":"negative"}
+{"text":"The replacement arrived damaged again.","label":"negative"}
+{"text":"I appreciate the quick fix. Everything works now.","label":"positive"}
+{"text":"Thank you for resolving the billing issue so quickly.","label":"positive"}
+{"text":"The new update is excellent and much easier to use.","label":"positive"}
+{"text":"Your team was very helpful in recovering my account.","label":"positive"}
+{"text":"The replacement arrived early and works perfectly.","label":"positive"}
+{"text":"I am happy with the solution you provided.","label":"positive"}
+{"text":"Thanks for the clear instructions. I got back in.","label":"positive"}
+{"text":"Great service, the refund arrived today.","label":"positive"}
+{"text":"The agent fixed my issue and was very kind.","label":"positive"}
+{"text":"How do I change the email address on my account?","label":"neutral"}
+{"text":"Where can I download an invoice for order 4821?","label":"neutral"}
+{"text":"Please tell me the status of ticket T-102.","label":"neutral"}
+{"text":"What time does the scheduled maintenance begin?","label":"neutral"}
+{"text":"I need to update my shipping address.","label":"neutral"}
+{"text":"Can I change my subscription to a monthly plan?","label":"neutral"}
+{"text":"The order number is 5730. When will it ship?","label":"neutral"}
+{"text":"Where is the setting for email notifications?","label":"neutral"}
+{"text":"Does the product support two-factor authentication?","label":"neutral"}

@@ -3,12 +3,17 @@ fastapi
 uvicorn[standard]
 python-dotenv
 
-# Multi-agent workflow and Groq LLM provider
+# Multi-agent workflow and local Ollama connection
 crewai
-groq
 
 # Local vector database for knowledge retrieval
 chromadb
+sentence-transformers
+pypdf
 litellm
-crewai[google-genai]
-crewai-tools
+SQLAlchemy
+psycopg[binary]
+PyJWT
+bcrypt
+python-multipart
+email-validator
